@@ -1,0 +1,4 @@
+charts/*.png
+data/price_cache.parquet
+__pycache__/
+*.pyc
